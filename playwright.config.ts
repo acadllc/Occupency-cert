@@ -1,7 +1,8 @@
 import { defineConfig } from '@playwright/test';
 import { existsSync } from 'node:fs';
 
-const localChromium = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome';
+// a preinstalled Chromium in cloud containers (stable link first; CI downloads its own)
+const localChromium = ['/opt/pw-browsers/chromium', '/opt/pw-browsers/chromium-1194/chrome-linux/chrome'].find((p) => existsSync(p));
 
 export default defineConfig({
   testDir: 'tests/e2e',
@@ -13,7 +14,7 @@ export default defineConfig({
     trace: 'retain-on-failure',
     // a UTF-8 locale: without one Chromium on Linux saves Arabic download names as "download"
     launchOptions: {
-      ...(existsSync(localChromium) ? { executablePath: localChromium } : {}),
+      ...(localChromium ? { executablePath: localChromium } : {}),
       env: { ...process.env, LANG: 'C.UTF-8', LC_ALL: 'C.UTF-8' },
     },
   },

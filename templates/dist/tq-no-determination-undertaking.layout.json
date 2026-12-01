@@ -1,9 +1,9 @@
 {
  "key": "tq-no-determination-undertaking",
- "version": 1,
+ "version": 2,
  "format": "pdf",
  "sourceSha256": "8dd6690e9afbea9ae8f77bf971f1b87a98dffbc765f190b1f91f0b6e76450032",
- "baseSha256": "c2033819086cf19da7704f59fd1e78198650cb1f8cedac22055059ab56b80dfe",
+ "baseSha256": "0bad2a53640eeeacfb1dd372d8ea694e790be28b519dd04551b93ce6a1cad63e",
  "pageCount": 1,
  "pages": [
   {
@@ -55,6 +55,15 @@
     410,
     268,
     433
+   ]
+  },
+  "usage": {
+   "page": 0,
+   "rect": [
+    60,
+    440,
+    229,
+    458
    ]
   }
  },

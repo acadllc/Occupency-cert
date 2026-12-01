@@ -1,6 +1,6 @@
 {
   "key": "tq-no-determination-undertaking",
-  "version": 1,
+  "version": 2,
   "status": "verified",
   "name": "Undertaking – no people of determination among the users",
   "nameAr": "تعهد بعدم وجود ذوي الهمم",
@@ -46,6 +46,12 @@
           410,
           268,
           433
+        ],
+        [
+          190,
+          438,
+          229,
+          459
         ]
       ],
       "remove_ink": [
@@ -110,6 +116,16 @@
         410,
         268,
         433
+      ]
+    },
+    "usage": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        60,
+        440,
+        229,
+        458
       ]
     }
   },
@@ -197,6 +213,23 @@
       ],
       "dir": "rtl",
       "align": "center",
+      "valign": "middle"
+    },
+    {
+      "slot": "usage",
+      "value": "determination_usage_ar= ? \"المزرعة\" : determination_usage_ar",
+      "font": "sans",
+      "bold": false,
+      "size": 14,
+      "minSize": 7,
+      "padding": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "dir": "rtl",
+      "align": "right",
       "valign": "middle"
     }
   ]

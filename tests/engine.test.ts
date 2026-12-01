@@ -11,6 +11,7 @@ import {
   formatDate,
   isGeneratable,
   resolveValue,
+  isEmptyValue,
   stampBox,
   templateSpecificFields,
   validateFields,
@@ -91,6 +92,18 @@ describe('field values', () => {
       'الادوار السكنيه   (R2)\nبمساحه اجماليه 992.2\n992.2/18.5 = 53 شخص\n\nبمساحه اجماليه 128.3\n128.3/4.65 = 27 شخص',
     );
     expect(resolveValue('@occupant_load_text_ar', ctx({ occ1_label: 'x', occ1_factor: '18.5' }))).toBe('');
+  });
+
+  it('reads a table field by column: one cell per row, or the filled cells side by side', () => {
+    const t = { taqneen_buildings_table: [{ no: '1', usage: 'فيلا' }, { no: '2', usage: '' }, { no: '3', usage: 'مجلس' }] };
+    expect(resolveValue('taqneen_buildings_table|col:usage|lines:1-1', ctx(t))).toBe('فيلا');
+    expect(resolveValue('taqneen_buildings_table|col:usage|lines:2-2', ctx(t))).toBe('');
+    expect(resolveValue('taqneen_buildings_table|col:no|lines:3-3', ctx(t))).toBe('3');
+    expect(resolveValue('taqneen_buildings_table|col:usage|lines:4-4', ctx(t))).toBe('');
+    expect(resolveValue('taqneen_buildings_table|col:usage|join', ctx(t))).toBe('فيلا - مجلس');
+    expect(resolveValue('taqneen_buildings_table|col:usage|join', ctx({}))).toBe('');
+    expect(isEmptyValue([{ no: ' ', usage: '' }])).toBe(true);
+    expect(isEmptyValue([{ no: '1' }])).toBe(false);
   });
 
   it('never prints undefined/null', () => {
