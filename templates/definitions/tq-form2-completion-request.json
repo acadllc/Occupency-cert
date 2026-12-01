@@ -343,7 +343,7 @@
     },
     {
       "slot": "buildings_count",
-      "value": "taqneen_buildings|count",
+      "value": "buildings_to_certify_count",
       "font": "sans",
       "bold": false,
       "size": 13,
