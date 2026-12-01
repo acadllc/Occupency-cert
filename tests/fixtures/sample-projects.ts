@@ -13,6 +13,7 @@ export const sampleProject: ProjectFields = {
   plot_dimensions: '30 x 40',
   transaction_number: 'T-2026-0457',
   floors_count: 'أرضي + أول',
+  buildings_to_certify_count: '2',
   determination_usage_ar: 'المزرعة',
   building_ratio: '35 %',
   taqneen_buildings: 'VILLA\nSERVICE BLOCK\nMAJLIS\nLABOUR ROOM\nSTORE 01\nWATER TANK\nELEC. ROOM 01\nGUARD ROOM',

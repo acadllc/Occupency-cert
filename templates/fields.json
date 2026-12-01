@@ -428,6 +428,21 @@
       "optional": true
     },
     {
+      "key": "buildings_to_certify_count",
+      "label": "Number of buildings to receive a completion certificate (Form 2)",
+      "labelAr": "عدد المباني المراد إصدار شهادة إتمام مبنى لها",
+      "type": "text",
+      "dir": "ltr",
+      "group": "taqneen",
+      "scope": "template",
+      "templates": [
+        "tq-form2-completion-request"
+      ],
+      "maxLength": 20,
+      "optional": true,
+      "placeholder": "e.g. 2"
+    },
+    {
       "key": "determination_usage_ar",
       "label": "Use of the property (people of determination undertaking)",
       "labelAr": "الاستخدام في تعهد ذوي الهمم",
@@ -452,7 +467,7 @@
       "scope": "template",
       "maxLength": 800,
       "placeholder": "VILLA\nSERVICE BLOCK\nMAJLIS",
-      "help": "One building per line. Printed in the general plot description and the buildings table (Taqneen Form 13, Occupancy Form 30), in the Taqneen completion percentage letter (each at 100%), and counted in Taqneen Form 2.",
+      "help": "One building per line. Printed in the general plot description of Taqneen Form 13 and Occupancy Form 30, and in the Taqneen completion percentage letter (each at 100%).",
       "templates": [
         "tq-completion-percentage",
         "tq-form13",
