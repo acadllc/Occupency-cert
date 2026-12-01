@@ -31071,6 +31071,57 @@
       "dir": "ltr",
       "align": "center",
       "valign": "middle"
+     },
+     {
+      "slot": "plot_dimensions",
+      "value": "plot_dimensions",
+      "font": "sans",
+      "bold": false,
+      "size": 12,
+      "minSize": 6,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "transaction_number",
+      "value": "transaction_number",
+      "font": "sans",
+      "bold": false,
+      "size": 12,
+      "minSize": 6,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "floors_count",
+      "value": "floors_count",
+      "font": "sans",
+      "bold": true,
+      "size": 12,
+      "minSize": 6,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "rtl",
+      "align": "center",
+      "valign": "middle"
      }
     ]
    },
@@ -31176,6 +31227,33 @@
        546,
        338,
        565
+      ]
+     },
+     "plot_dimensions": {
+      "page": 0,
+      "rect": [
+       38,
+       265,
+       186,
+       280
+      ]
+     },
+     "transaction_number": {
+      "page": 0,
+      "rect": [
+       38,
+       281,
+       186,
+       296
+      ]
+     },
+     "floors_count": {
+      "page": 0,
+      "rect": [
+       38,
+       297,
+       186,
+       312
       ]
      }
     },
@@ -31945,7 +32023,7 @@
   {
    "definition": {
     "key": "tq-no-determination-undertaking",
-    "version": 1,
+    "version": 2,
     "status": "verified",
     "name": "Undertaking – no people of determination among the users",
     "nameAr": "تعهد بعدم وجود ذوي الهمم",
@@ -32040,15 +32118,32 @@
       "dir": "rtl",
       "align": "center",
       "valign": "middle"
+     },
+     {
+      "slot": "usage",
+      "value": "determination_usage_ar= ? \"المزرعة\" : determination_usage_ar",
+      "font": "sans",
+      "bold": false,
+      "size": 14,
+      "minSize": 7,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "rtl",
+      "align": "right",
+      "valign": "middle"
      }
     ]
    },
    "layout": {
     "key": "tq-no-determination-undertaking",
-    "version": 1,
+    "version": 2,
     "format": "pdf",
     "sourceSha256": "8dd6690e9afbea9ae8f77bf971f1b87a98dffbc765f190b1f91f0b6e76450032",
-    "baseSha256": "c2033819086cf19da7704f59fd1e78198650cb1f8cedac22055059ab56b80dfe",
+    "baseSha256": "0bad2a53640eeeacfb1dd372d8ea694e790be28b519dd04551b93ce6a1cad63e",
     "pageCount": 1,
     "pages": [
      {
@@ -32100,6 +32195,15 @@
        410,
        268,
        433
+      ]
+     },
+     "usage": {
+      "page": 0,
+      "rect": [
+       60,
+       440,
+       229,
+       458
       ]
      }
     },

@@ -189,6 +189,36 @@
         338,
         565
       ]
+    },
+    "plot_dimensions": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        38,
+        265,
+        186,
+        280
+      ]
+    },
+    "transaction_number": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        38,
+        281,
+        186,
+        296
+      ]
+    },
+    "floors_count": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        38,
+        297,
+        186,
+        312
+      ]
     }
   },
   "fields": [
@@ -359,6 +389,57 @@
         0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+    },
+    {
+      "slot": "plot_dimensions",
+      "value": "plot_dimensions",
+      "font": "sans",
+      "bold": false,
+      "size": 12,
+      "minSize": 6,
+      "padding": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+    },
+    {
+      "slot": "transaction_number",
+      "value": "transaction_number",
+      "font": "sans",
+      "bold": false,
+      "size": 12,
+      "minSize": 6,
+      "padding": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+    },
+    {
+      "slot": "floors_count",
+      "value": "floors_count",
+      "font": "sans",
+      "bold": true,
+      "size": 12,
+      "minSize": 6,
+      "padding": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "dir": "rtl",
       "align": "center",
       "valign": "middle"
     }

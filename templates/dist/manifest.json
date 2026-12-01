@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-03",
+ "generated": "2026-12-01",
  "templates": [
   {
    "key": "archive-drawings-explanation",
@@ -627,8 +627,8 @@
   },
   {
    "key": "tq-no-determination-undertaking",
-   "version": 1,
-   "baseSha256": "c2033819086cf19da7704f59fd1e78198650cb1f8cedac22055059ab56b80dfe",
+   "version": 2,
+   "baseSha256": "0bad2a53640eeeacfb1dd372d8ea694e790be28b519dd04551b93ce6a1cad63e",
    "pageCount": 1
   },
   {

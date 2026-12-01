@@ -28,6 +28,10 @@
     {
       "key": "occupant_load",
       "label": "Occupant load – نسبة الإشغال للمبنى"
+    },
+    {
+      "key": "taqneen",
+      "label": "Taqneen – تقنين"
     }
   ],
   "fields": [
@@ -302,11 +306,14 @@
       "labelAr": "مساحة القسيمة",
       "type": "text",
       "dir": "ltr",
-      "group": "location",
-      "scope": "shared",
+      "group": "taqneen",
+      "scope": "template",
       "maxLength": 30,
       "optional": true,
-      "placeholder": "e.g. 1200.00"
+      "placeholder": "e.g. 1200.00",
+      "templates": [
+        "tq-form2-completion-request"
+      ]
     },
     {
       "key": "project_description_ar",
@@ -367,33 +374,105 @@
       "labelAr": "نسبة البناء",
       "type": "text",
       "dir": "ltr",
-      "group": "description",
-      "scope": "shared",
+      "group": "taqneen",
+      "scope": "template",
       "maxLength": 20,
       "optional": true,
-      "placeholder": "e.g. 3.4 %"
+      "placeholder": "e.g. 3.4 %",
+      "templates": [
+        "tq-form2-completion-request"
+      ]
+    },
+    {
+      "key": "plot_dimensions",
+      "label": "Plot dimensions (Form 2)",
+      "labelAr": "أبعاد القسيمة",
+      "type": "text",
+      "dir": "ltr",
+      "templates": [
+        "tq-form2-completion-request"
+      ],
+      "maxLength": 40,
+      "placeholder": "e.g. 30 x 40",
+      "group": "taqneen",
+      "scope": "template",
+      "optional": true
+    },
+    {
+      "key": "transaction_number",
+      "label": "Transaction number (Form 2)",
+      "labelAr": "رقم المعاملة",
+      "type": "text",
+      "dir": "ltr",
+      "templates": [
+        "tq-form2-completion-request"
+      ],
+      "maxLength": 40,
+      "group": "taqneen",
+      "scope": "template",
+      "optional": true
+    },
+    {
+      "key": "floors_count",
+      "label": "Number of floors (Form 2)",
+      "labelAr": "عدد الطوابق",
+      "type": "text",
+      "dir": "rtl",
+      "templates": [
+        "tq-form2-completion-request"
+      ],
+      "maxLength": 40,
+      "placeholder": "e.g. أرضي + أول",
+      "group": "taqneen",
+      "scope": "template",
+      "optional": true
+    },
+    {
+      "key": "determination_usage_ar",
+      "label": "Use of the property (people of determination undertaking)",
+      "labelAr": "الاستخدام في تعهد ذوي الهمم",
+      "type": "text",
+      "dir": "rtl",
+      "templates": [
+        "tq-no-determination-undertaking"
+      ],
+      "maxLength": 60,
+      "default": "المزرعة",
+      "help": "Printed as the last word of the undertaking (default: المزرعة).",
+      "group": "taqneen",
+      "scope": "template"
     },
     {
       "key": "taqneen_buildings",
-      "label": "Existing buildings (one per line)",
-      "labelAr": "المباني القائمة – الوصف العام للقسيمة (مبنى في كل سطر)",
+      "label": "Project components – existing buildings (one per line)",
+      "labelAr": "مكونات المشروع – المباني القائمة (مبنى في كل سطر)",
       "type": "textarea",
       "dir": "ltr",
-      "group": "description",
-      "scope": "shared",
+      "group": "taqneen",
+      "scope": "template",
       "maxLength": 800,
       "placeholder": "VILLA\nSERVICE BLOCK\nMAJLIS",
-      "help": "One building per line. Printed in the general plot description and the buildings table (Taqneen Form 13, Occupancy Form 30), in the Taqneen completion percentage letter (each at 100%), and counted in Taqneen Form 2."
+      "help": "One building per line. Printed in the general plot description and the buildings table (Taqneen Form 13, Occupancy Form 30), in the Taqneen completion percentage letter (each at 100%), and counted in Taqneen Form 2.",
+      "templates": [
+        "tq-completion-percentage",
+        "tq-form13",
+        "tq-form2-completion-request",
+        "structural-inspection-report"
+      ]
     },
     {
       "key": "taqneen_architectural_description",
       "label": "Architectural description of the buildings to be legalized",
       "labelAr": "الوصف المعماري للمباني المراد تقنين وضعها",
       "type": "textarea",
-      "group": "description",
-      "scope": "shared",
+      "group": "taqneen",
+      "scope": "template",
       "maxLength": 800,
-      "optional": true
+      "optional": true,
+      "templates": [
+        "tq-form13",
+        "structural-inspection-report"
+      ]
     },
     {
       "key": "permitted",
@@ -1285,7 +1364,7 @@
       "label": "Construction date (Form 13)",
       "labelAr": "تاريخ البناء",
       "type": "select",
-      "group": "document",
+      "group": "taqneen",
       "scope": "template",
       "templates": [
         "tq-form13"

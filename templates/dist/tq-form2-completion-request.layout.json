@@ -101,6 +101,33 @@
     338,
     565
    ]
+  },
+  "plot_dimensions": {
+   "page": 0,
+   "rect": [
+    38,
+    265,
+    186,
+    280
+   ]
+  },
+  "transaction_number": {
+   "page": 0,
+   "rect": [
+    38,
+    281,
+    186,
+    296
+   ]
+  },
+  "floors_count": {
+   "page": 0,
+   "rect": [
+    38,
+    297,
+    186,
+    312
+   ]
   }
  },
  "docx": null,
