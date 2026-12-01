@@ -1,4 +1,4 @@
-import { optionsOf, type FieldDef, type FieldValue } from '@acad/engine';
+import { optionsOf, type FieldDef, type FieldValue, type TableRow } from '@acad/engine';
 import { company } from '../lib/config';
 
 interface Props {
@@ -70,6 +70,51 @@ export function FieldInput({ def, value, onChange, missing, error }: Props) {
       );
       break;
     }
+    case 'table': {
+      // rows of free text, one input per column (e.g. the buildings table of Taqneen Form 13)
+      const rows = Array.isArray(value) ? (value as TableRow[]) : [];
+      const cols = def.columns ?? [];
+      const max = def.maxItems ?? 20;
+      const setCell = (r: number, key: string, text: string) => onChange(rows.map((row, i) => (i === r ? { ...row, [key]: text } : row)));
+      control = (
+        <div className="table-input" role="group" aria-labelledby={`${id}-label`}>
+          <table className="table" dir="rtl">
+            <thead>
+              <tr>
+                {cols.map((c) => (
+                  <th key={c.key}>
+                    <span dir="rtl">{c.ar}</span>
+                    <br />
+                    <span dir="ltr">{c.en}</span>
+                  </th>
+                ))}
+                <th aria-label="Remove row" />
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((row, r) => (
+                <tr key={r}>
+                  {cols.map((c) => (
+                    <td key={c.key}>
+                      <input className="input" dir={c.dir ?? 'auto'} value={row[c.key] ?? ''} maxLength={200} aria-label={`${c.en} – row ${r + 1}`} onChange={(e) => setCell(r, c.key, e.target.value)} />
+                    </td>
+                  ))}
+                  <td>
+                    <button type="button" className="btn btn-sm btn-ghost" aria-label={`Remove row ${r + 1}`} onClick={() => onChange(rows.filter((_, i) => i !== r))}>
+                      ✕
+                    </button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <button type="button" className="btn btn-sm" disabled={rows.length >= max} onClick={() => onChange([...rows, {}])}>
+            ＋ Add row ({rows.length}/{max})
+          </button>
+        </div>
+      );
+      break;
+    }
     default:
       control = (
         <input id={id} className={cls} dir={dir} type={def.format === 'email' ? 'email' : def.format === 'phone' ? 'tel' : 'text'} inputMode={def.format === 'phone' ? 'tel' : undefined} value={str} maxLength={def.maxLength} placeholder={def.placeholder} aria-invalid={!!error} aria-describedby={describedBy} autoComplete="off" onChange={(e) => onChange(e.target.value)} />
@@ -77,7 +122,7 @@ export function FieldInput({ def, value, onChange, missing, error }: Props) {
   }
 
   return (
-    <div className={`field${def.type === 'textarea' || def.type === 'multiselect' || def.type === 'yesno' ? ' span-2' : ''}`}>
+    <div className={`field${def.type === 'textarea' || def.type === 'multiselect' || def.type === 'yesno' || def.type === 'table' ? ' span-2' : ''}`}>
       <label htmlFor={id} id={`${id}-label`}>
         <span>
           {def.label}

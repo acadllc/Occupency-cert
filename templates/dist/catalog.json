@@ -29606,8 +29606,42 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_no_1",
-      "value": "taqneen_buildings|number|lines:1-1",
+      "slot": "bld_condition_1",
+      "value": "taqneen_buildings_table|col:condition|lines:1-1",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_1",
+      "value": "taqneen_buildings_table|col:roof|lines:1-1",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_1",
+      "value": "taqneen_buildings_table|col:area|lines:1-1",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29623,11 +29657,62 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_1",
-      "value": "taqneen_buildings|lines:1-1",
+      "slot": "bld_units_1",
+      "value": "taqneen_buildings_table|col:units|lines:1-1",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_1",
+      "value": "taqneen_buildings_table|col:floors|lines:1-1",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_1",
+      "value": "taqneen_buildings_table|col:usage|lines:1-1",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_no_1",
+      "value": "taqneen_buildings_table|col:no|lines:1-1",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29636,12 +29721,114 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_condition_2",
+      "value": "taqneen_buildings_table|col:condition|lines:2-2",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_2",
+      "value": "taqneen_buildings_table|col:roof|lines:2-2",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_2",
+      "value": "taqneen_buildings_table|col:area|lines:2-2",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_2",
+      "value": "taqneen_buildings_table|col:units|lines:2-2",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_2",
+      "value": "taqneen_buildings_table|col:floors|lines:2-2",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_2",
+      "value": "taqneen_buildings_table|col:usage|lines:2-2",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_2",
-      "value": "taqneen_buildings|number|lines:2-2",
+      "value": "taqneen_buildings_table|col:no|lines:2-2",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29657,11 +29844,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_2",
-      "value": "taqneen_buildings|lines:2-2",
+      "slot": "bld_condition_3",
+      "value": "taqneen_buildings_table|col:condition|lines:3-3",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_3",
+      "value": "taqneen_buildings_table|col:roof|lines:3-3",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_3",
+      "value": "taqneen_buildings_table|col:area|lines:3-3",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29670,12 +29891,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_3",
+      "value": "taqneen_buildings_table|col:units|lines:3-3",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_3",
+      "value": "taqneen_buildings_table|col:floors|lines:3-3",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_3",
+      "value": "taqneen_buildings_table|col:usage|lines:3-3",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_3",
-      "value": "taqneen_buildings|number|lines:3-3",
+      "value": "taqneen_buildings_table|col:no|lines:3-3",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29691,11 +29963,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_3",
-      "value": "taqneen_buildings|lines:3-3",
+      "slot": "bld_condition_4",
+      "value": "taqneen_buildings_table|col:condition|lines:4-4",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_4",
+      "value": "taqneen_buildings_table|col:roof|lines:4-4",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_4",
+      "value": "taqneen_buildings_table|col:area|lines:4-4",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29704,12 +30010,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_4",
+      "value": "taqneen_buildings_table|col:units|lines:4-4",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_4",
+      "value": "taqneen_buildings_table|col:floors|lines:4-4",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_4",
+      "value": "taqneen_buildings_table|col:usage|lines:4-4",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_4",
-      "value": "taqneen_buildings|number|lines:4-4",
+      "value": "taqneen_buildings_table|col:no|lines:4-4",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29725,11 +30082,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_4",
-      "value": "taqneen_buildings|lines:4-4",
+      "slot": "bld_condition_5",
+      "value": "taqneen_buildings_table|col:condition|lines:5-5",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_5",
+      "value": "taqneen_buildings_table|col:roof|lines:5-5",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_5",
+      "value": "taqneen_buildings_table|col:area|lines:5-5",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29738,12 +30129,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_5",
+      "value": "taqneen_buildings_table|col:units|lines:5-5",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_5",
+      "value": "taqneen_buildings_table|col:floors|lines:5-5",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_5",
+      "value": "taqneen_buildings_table|col:usage|lines:5-5",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_5",
-      "value": "taqneen_buildings|number|lines:5-5",
+      "value": "taqneen_buildings_table|col:no|lines:5-5",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29759,11 +30201,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_5",
-      "value": "taqneen_buildings|lines:5-5",
+      "slot": "bld_condition_6",
+      "value": "taqneen_buildings_table|col:condition|lines:6-6",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_6",
+      "value": "taqneen_buildings_table|col:roof|lines:6-6",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_6",
+      "value": "taqneen_buildings_table|col:area|lines:6-6",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29772,12 +30248,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_6",
+      "value": "taqneen_buildings_table|col:units|lines:6-6",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_6",
+      "value": "taqneen_buildings_table|col:floors|lines:6-6",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_6",
+      "value": "taqneen_buildings_table|col:usage|lines:6-6",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_6",
-      "value": "taqneen_buildings|number|lines:6-6",
+      "value": "taqneen_buildings_table|col:no|lines:6-6",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29793,11 +30320,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_6",
-      "value": "taqneen_buildings|lines:6-6",
+      "slot": "bld_condition_7",
+      "value": "taqneen_buildings_table|col:condition|lines:7-7",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_7",
+      "value": "taqneen_buildings_table|col:roof|lines:7-7",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_7",
+      "value": "taqneen_buildings_table|col:area|lines:7-7",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29806,12 +30367,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_7",
+      "value": "taqneen_buildings_table|col:units|lines:7-7",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_7",
+      "value": "taqneen_buildings_table|col:floors|lines:7-7",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_7",
+      "value": "taqneen_buildings_table|col:usage|lines:7-7",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_7",
-      "value": "taqneen_buildings|number|lines:7-7",
+      "value": "taqneen_buildings_table|col:no|lines:7-7",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29827,11 +30439,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_7",
-      "value": "taqneen_buildings|lines:7-7",
+      "slot": "bld_condition_8",
+      "value": "taqneen_buildings_table|col:condition|lines:8-8",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_8",
+      "value": "taqneen_buildings_table|col:roof|lines:8-8",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_8",
+      "value": "taqneen_buildings_table|col:area|lines:8-8",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29840,12 +30486,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_8",
+      "value": "taqneen_buildings_table|col:units|lines:8-8",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_8",
+      "value": "taqneen_buildings_table|col:floors|lines:8-8",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_8",
+      "value": "taqneen_buildings_table|col:usage|lines:8-8",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_8",
-      "value": "taqneen_buildings|number|lines:8-8",
+      "value": "taqneen_buildings_table|col:no|lines:8-8",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29861,11 +30558,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_8",
-      "value": "taqneen_buildings|lines:8-8",
+      "slot": "bld_condition_9",
+      "value": "taqneen_buildings_table|col:condition|lines:9-9",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_9",
+      "value": "taqneen_buildings_table|col:roof|lines:9-9",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_9",
+      "value": "taqneen_buildings_table|col:area|lines:9-9",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29874,12 +30605,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_9",
+      "value": "taqneen_buildings_table|col:units|lines:9-9",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_9",
+      "value": "taqneen_buildings_table|col:floors|lines:9-9",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_9",
+      "value": "taqneen_buildings_table|col:usage|lines:9-9",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_9",
-      "value": "taqneen_buildings|number|lines:9-9",
+      "value": "taqneen_buildings_table|col:no|lines:9-9",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29895,11 +30677,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_9",
-      "value": "taqneen_buildings|lines:9-9",
+      "slot": "bld_condition_10",
+      "value": "taqneen_buildings_table|col:condition|lines:10-10",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_10",
+      "value": "taqneen_buildings_table|col:roof|lines:10-10",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_10",
+      "value": "taqneen_buildings_table|col:area|lines:10-10",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29908,12 +30724,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_10",
+      "value": "taqneen_buildings_table|col:units|lines:10-10",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_10",
+      "value": "taqneen_buildings_table|col:floors|lines:10-10",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_10",
+      "value": "taqneen_buildings_table|col:usage|lines:10-10",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_10",
-      "value": "taqneen_buildings|number|lines:10-10",
+      "value": "taqneen_buildings_table|col:no|lines:10-10",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29929,11 +30796,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_10",
-      "value": "taqneen_buildings|lines:10-10",
+      "slot": "bld_condition_11",
+      "value": "taqneen_buildings_table|col:condition|lines:11-11",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_11",
+      "value": "taqneen_buildings_table|col:roof|lines:11-11",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_11",
+      "value": "taqneen_buildings_table|col:area|lines:11-11",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29942,12 +30843,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_11",
+      "value": "taqneen_buildings_table|col:units|lines:11-11",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_11",
+      "value": "taqneen_buildings_table|col:floors|lines:11-11",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_11",
+      "value": "taqneen_buildings_table|col:usage|lines:11-11",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_11",
-      "value": "taqneen_buildings|number|lines:11-11",
+      "value": "taqneen_buildings_table|col:no|lines:11-11",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29963,11 +30915,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_11",
-      "value": "taqneen_buildings|lines:11-11",
+      "slot": "bld_condition_12",
+      "value": "taqneen_buildings_table|col:condition|lines:12-12",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_12",
+      "value": "taqneen_buildings_table|col:roof|lines:12-12",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_12",
+      "value": "taqneen_buildings_table|col:area|lines:12-12",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -29976,12 +30962,63 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_12",
+      "value": "taqneen_buildings_table|col:units|lines:12-12",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_12",
+      "value": "taqneen_buildings_table|col:floors|lines:12-12",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_12",
+      "value": "taqneen_buildings_table|col:usage|lines:12-12",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_12",
-      "value": "taqneen_buildings|number|lines:12-12",
+      "value": "taqneen_buildings_table|col:no|lines:12-12",
       "font": "sans",
       "bold": false,
       "size": 9,
@@ -29997,11 +31034,45 @@
       "valign": "middle"
      },
      {
-      "slot": "bld_use_12",
-      "value": "taqneen_buildings|lines:12-12",
+      "slot": "bld_condition_13",
+      "value": "taqneen_buildings_table|col:condition|lines:13-13",
       "font": "sans",
-      "bold": true,
-      "size": 8.5,
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_roof_13",
+      "value": "taqneen_buildings_table|col:roof|lines:13-13",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_area_13",
+      "value": "taqneen_buildings_table|col:area|lines:13-13",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
       "minSize": 5,
       "padding": [
        1,
@@ -30010,32 +31081,66 @@
        0
       ],
       "dir": "ltr",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_units_13",
+      "value": "taqneen_buildings_table|col:units|lines:13-13",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_floors_13",
+      "value": "taqneen_buildings_table|col:floors|lines:13-13",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
+      "align": "center",
+      "valign": "middle"
+     },
+     {
+      "slot": "bld_usage_13",
+      "value": "taqneen_buildings_table|col:usage|lines:13-13",
+      "font": "sans",
+      "bold": false,
+      "size": 9,
+      "minSize": 5,
+      "padding": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "dir": "auto",
       "align": "center",
       "valign": "middle"
      },
      {
       "slot": "bld_no_13",
-      "value": "taqneen_buildings|number|lines:13-13",
+      "value": "taqneen_buildings_table|col:no|lines:13-13",
       "font": "sans",
       "bold": false,
       "size": 9,
-      "minSize": 5,
-      "padding": [
-       1,
-       0,
-       1,
-       0
-      ],
-      "dir": "ltr",
-      "align": "center",
-      "valign": "middle"
-     },
-     {
-      "slot": "bld_use_13",
-      "value": "taqneen_buildings|lines:13-13",
-      "font": "sans",
-      "bold": true,
-      "size": 8.5,
       "minSize": 5,
       "padding": [
        1,
@@ -30049,7 +31154,7 @@
      },
      {
       "slot": "arch_description",
-      "value": "taqneen_architectural_description",
+      "value": "taqneen_buildings_table|col:usage|join",
       "font": "sans",
       "bold": false,
       "size": 11,
@@ -30311,6 +31416,69 @@
        434
       ]
      },
+     "arch_description": {
+      "page": 0,
+      "rect": [
+       16,
+       713,
+       566,
+       856
+      ]
+     },
+     "bld_condition_1": {
+      "page": 0,
+      "rect": [
+       10.5,
+       479.7,
+       102.8,
+       493.05
+      ]
+     },
+     "bld_roof_1": {
+      "page": 0,
+      "rect": [
+       104.8,
+       479.7,
+       183,
+       493.05
+      ]
+     },
+     "bld_area_1": {
+      "page": 0,
+      "rect": [
+       185,
+       479.7,
+       263,
+       493.05
+      ]
+     },
+     "bld_units_1": {
+      "page": 0,
+      "rect": [
+       265,
+       479.7,
+       371.8,
+       493.05
+      ]
+     },
+     "bld_floors_1": {
+      "page": 0,
+      "rect": [
+       373.8,
+       479.7,
+       429.9,
+       493.05
+      ]
+     },
+     "bld_usage_1": {
+      "page": 0,
+      "rect": [
+       431.9,
+       479.7,
+       502.9,
+       493.05
+      ]
+     },
      "bld_no_1": {
       "page": 0,
       "rect": [
@@ -30320,13 +31488,58 @@
        493.05
       ]
      },
-     "bld_use_1": {
+     "bld_condition_2": {
+      "page": 0,
+      "rect": [
+       10.5,
+       494.65,
+       102.8,
+       508.01
+      ]
+     },
+     "bld_roof_2": {
+      "page": 0,
+      "rect": [
+       104.8,
+       494.65,
+       183,
+       508.01
+      ]
+     },
+     "bld_area_2": {
+      "page": 0,
+      "rect": [
+       185,
+       494.65,
+       263,
+       508.01
+      ]
+     },
+     "bld_units_2": {
+      "page": 0,
+      "rect": [
+       265,
+       494.65,
+       371.8,
+       508.01
+      ]
+     },
+     "bld_floors_2": {
+      "page": 0,
+      "rect": [
+       373.8,
+       494.65,
+       429.9,
+       508.01
+      ]
+     },
+     "bld_usage_2": {
       "page": 0,
       "rect": [
        431.9,
-       479.7,
+       494.65,
        502.9,
-       493.05
+       508.01
       ]
      },
      "bld_no_2": {
@@ -30338,13 +31551,58 @@
        508.01
       ]
      },
-     "bld_use_2": {
+     "bld_condition_3": {
+      "page": 0,
+      "rect": [
+       10.5,
+       509.61,
+       102.8,
+       522.96
+      ]
+     },
+     "bld_roof_3": {
+      "page": 0,
+      "rect": [
+       104.8,
+       509.61,
+       183,
+       522.96
+      ]
+     },
+     "bld_area_3": {
+      "page": 0,
+      "rect": [
+       185,
+       509.61,
+       263,
+       522.96
+      ]
+     },
+     "bld_units_3": {
+      "page": 0,
+      "rect": [
+       265,
+       509.61,
+       371.8,
+       522.96
+      ]
+     },
+     "bld_floors_3": {
+      "page": 0,
+      "rect": [
+       373.8,
+       509.61,
+       429.9,
+       522.96
+      ]
+     },
+     "bld_usage_3": {
       "page": 0,
       "rect": [
        431.9,
-       494.65,
+       509.61,
        502.9,
-       508.01
+       522.96
       ]
      },
      "bld_no_3": {
@@ -30356,13 +31614,58 @@
        522.96
       ]
      },
-     "bld_use_3": {
+     "bld_condition_4": {
+      "page": 0,
+      "rect": [
+       10.5,
+       524.56,
+       102.8,
+       537.92
+      ]
+     },
+     "bld_roof_4": {
+      "page": 0,
+      "rect": [
+       104.8,
+       524.56,
+       183,
+       537.92
+      ]
+     },
+     "bld_area_4": {
+      "page": 0,
+      "rect": [
+       185,
+       524.56,
+       263,
+       537.92
+      ]
+     },
+     "bld_units_4": {
+      "page": 0,
+      "rect": [
+       265,
+       524.56,
+       371.8,
+       537.92
+      ]
+     },
+     "bld_floors_4": {
+      "page": 0,
+      "rect": [
+       373.8,
+       524.56,
+       429.9,
+       537.92
+      ]
+     },
+     "bld_usage_4": {
       "page": 0,
       "rect": [
        431.9,
-       509.61,
+       524.56,
        502.9,
-       522.96
+       537.92
       ]
      },
      "bld_no_4": {
@@ -30374,13 +31677,58 @@
        537.92
       ]
      },
-     "bld_use_4": {
+     "bld_condition_5": {
+      "page": 0,
+      "rect": [
+       10.5,
+       539.52,
+       102.8,
+       552.87
+      ]
+     },
+     "bld_roof_5": {
+      "page": 0,
+      "rect": [
+       104.8,
+       539.52,
+       183,
+       552.87
+      ]
+     },
+     "bld_area_5": {
+      "page": 0,
+      "rect": [
+       185,
+       539.52,
+       263,
+       552.87
+      ]
+     },
+     "bld_units_5": {
+      "page": 0,
+      "rect": [
+       265,
+       539.52,
+       371.8,
+       552.87
+      ]
+     },
+     "bld_floors_5": {
+      "page": 0,
+      "rect": [
+       373.8,
+       539.52,
+       429.9,
+       552.87
+      ]
+     },
+     "bld_usage_5": {
       "page": 0,
       "rect": [
        431.9,
-       524.56,
+       539.52,
        502.9,
-       537.92
+       552.87
       ]
      },
      "bld_no_5": {
@@ -30392,13 +31740,58 @@
        552.87
       ]
      },
-     "bld_use_5": {
+     "bld_condition_6": {
+      "page": 0,
+      "rect": [
+       10.5,
+       554.47,
+       102.8,
+       567.82
+      ]
+     },
+     "bld_roof_6": {
+      "page": 0,
+      "rect": [
+       104.8,
+       554.47,
+       183,
+       567.82
+      ]
+     },
+     "bld_area_6": {
+      "page": 0,
+      "rect": [
+       185,
+       554.47,
+       263,
+       567.82
+      ]
+     },
+     "bld_units_6": {
+      "page": 0,
+      "rect": [
+       265,
+       554.47,
+       371.8,
+       567.82
+      ]
+     },
+     "bld_floors_6": {
+      "page": 0,
+      "rect": [
+       373.8,
+       554.47,
+       429.9,
+       567.82
+      ]
+     },
+     "bld_usage_6": {
       "page": 0,
       "rect": [
        431.9,
-       539.52,
+       554.47,
        502.9,
-       552.87
+       567.82
       ]
      },
      "bld_no_6": {
@@ -30410,13 +31803,58 @@
        567.82
       ]
      },
-     "bld_use_6": {
+     "bld_condition_7": {
+      "page": 0,
+      "rect": [
+       10.5,
+       569.42,
+       102.8,
+       582.78
+      ]
+     },
+     "bld_roof_7": {
+      "page": 0,
+      "rect": [
+       104.8,
+       569.42,
+       183,
+       582.78
+      ]
+     },
+     "bld_area_7": {
+      "page": 0,
+      "rect": [
+       185,
+       569.42,
+       263,
+       582.78
+      ]
+     },
+     "bld_units_7": {
+      "page": 0,
+      "rect": [
+       265,
+       569.42,
+       371.8,
+       582.78
+      ]
+     },
+     "bld_floors_7": {
+      "page": 0,
+      "rect": [
+       373.8,
+       569.42,
+       429.9,
+       582.78
+      ]
+     },
+     "bld_usage_7": {
       "page": 0,
       "rect": [
        431.9,
-       554.47,
+       569.42,
        502.9,
-       567.82
+       582.78
       ]
      },
      "bld_no_7": {
@@ -30428,13 +31866,58 @@
        582.78
       ]
      },
-     "bld_use_7": {
+     "bld_condition_8": {
+      "page": 0,
+      "rect": [
+       10.5,
+       584.38,
+       102.8,
+       597.73
+      ]
+     },
+     "bld_roof_8": {
+      "page": 0,
+      "rect": [
+       104.8,
+       584.38,
+       183,
+       597.73
+      ]
+     },
+     "bld_area_8": {
+      "page": 0,
+      "rect": [
+       185,
+       584.38,
+       263,
+       597.73
+      ]
+     },
+     "bld_units_8": {
+      "page": 0,
+      "rect": [
+       265,
+       584.38,
+       371.8,
+       597.73
+      ]
+     },
+     "bld_floors_8": {
+      "page": 0,
+      "rect": [
+       373.8,
+       584.38,
+       429.9,
+       597.73
+      ]
+     },
+     "bld_usage_8": {
       "page": 0,
       "rect": [
        431.9,
-       569.42,
+       584.38,
        502.9,
-       582.78
+       597.73
       ]
      },
      "bld_no_8": {
@@ -30446,13 +31929,58 @@
        597.73
       ]
      },
-     "bld_use_8": {
+     "bld_condition_9": {
+      "page": 0,
+      "rect": [
+       10.5,
+       599.33,
+       102.8,
+       612.68
+      ]
+     },
+     "bld_roof_9": {
+      "page": 0,
+      "rect": [
+       104.8,
+       599.33,
+       183,
+       612.68
+      ]
+     },
+     "bld_area_9": {
+      "page": 0,
+      "rect": [
+       185,
+       599.33,
+       263,
+       612.68
+      ]
+     },
+     "bld_units_9": {
+      "page": 0,
+      "rect": [
+       265,
+       599.33,
+       371.8,
+       612.68
+      ]
+     },
+     "bld_floors_9": {
+      "page": 0,
+      "rect": [
+       373.8,
+       599.33,
+       429.9,
+       612.68
+      ]
+     },
+     "bld_usage_9": {
       "page": 0,
       "rect": [
        431.9,
-       584.38,
+       599.33,
        502.9,
-       597.73
+       612.68
       ]
      },
      "bld_no_9": {
@@ -30464,13 +31992,58 @@
        612.68
       ]
      },
-     "bld_use_9": {
+     "bld_condition_10": {
+      "page": 0,
+      "rect": [
+       10.5,
+       614.28,
+       102.8,
+       627.64
+      ]
+     },
+     "bld_roof_10": {
+      "page": 0,
+      "rect": [
+       104.8,
+       614.28,
+       183,
+       627.64
+      ]
+     },
+     "bld_area_10": {
+      "page": 0,
+      "rect": [
+       185,
+       614.28,
+       263,
+       627.64
+      ]
+     },
+     "bld_units_10": {
+      "page": 0,
+      "rect": [
+       265,
+       614.28,
+       371.8,
+       627.64
+      ]
+     },
+     "bld_floors_10": {
+      "page": 0,
+      "rect": [
+       373.8,
+       614.28,
+       429.9,
+       627.64
+      ]
+     },
+     "bld_usage_10": {
       "page": 0,
       "rect": [
        431.9,
-       599.33,
+       614.28,
        502.9,
-       612.68
+       627.64
       ]
      },
      "bld_no_10": {
@@ -30482,13 +32055,58 @@
        627.64
       ]
      },
-     "bld_use_10": {
+     "bld_condition_11": {
+      "page": 0,
+      "rect": [
+       10.5,
+       629.24,
+       102.8,
+       642.59
+      ]
+     },
+     "bld_roof_11": {
+      "page": 0,
+      "rect": [
+       104.8,
+       629.24,
+       183,
+       642.59
+      ]
+     },
+     "bld_area_11": {
+      "page": 0,
+      "rect": [
+       185,
+       629.24,
+       263,
+       642.59
+      ]
+     },
+     "bld_units_11": {
+      "page": 0,
+      "rect": [
+       265,
+       629.24,
+       371.8,
+       642.59
+      ]
+     },
+     "bld_floors_11": {
+      "page": 0,
+      "rect": [
+       373.8,
+       629.24,
+       429.9,
+       642.59
+      ]
+     },
+     "bld_usage_11": {
       "page": 0,
       "rect": [
        431.9,
-       614.28,
+       629.24,
        502.9,
-       627.64
+       642.59
       ]
      },
      "bld_no_11": {
@@ -30500,13 +32118,58 @@
        642.59
       ]
      },
-     "bld_use_11": {
+     "bld_condition_12": {
+      "page": 0,
+      "rect": [
+       10.5,
+       644.19,
+       102.8,
+       657.55
+      ]
+     },
+     "bld_roof_12": {
+      "page": 0,
+      "rect": [
+       104.8,
+       644.19,
+       183,
+       657.55
+      ]
+     },
+     "bld_area_12": {
+      "page": 0,
+      "rect": [
+       185,
+       644.19,
+       263,
+       657.55
+      ]
+     },
+     "bld_units_12": {
+      "page": 0,
+      "rect": [
+       265,
+       644.19,
+       371.8,
+       657.55
+      ]
+     },
+     "bld_floors_12": {
+      "page": 0,
+      "rect": [
+       373.8,
+       644.19,
+       429.9,
+       657.55
+      ]
+     },
+     "bld_usage_12": {
       "page": 0,
       "rect": [
        431.9,
-       629.24,
+       644.19,
        502.9,
-       642.59
+       657.55
       ]
      },
      "bld_no_12": {
@@ -30518,13 +32181,58 @@
        657.55
       ]
      },
-     "bld_use_12": {
+     "bld_condition_13": {
+      "page": 0,
+      "rect": [
+       10.5,
+       659.15,
+       102.8,
+       672.5
+      ]
+     },
+     "bld_roof_13": {
+      "page": 0,
+      "rect": [
+       104.8,
+       659.15,
+       183,
+       672.5
+      ]
+     },
+     "bld_area_13": {
+      "page": 0,
+      "rect": [
+       185,
+       659.15,
+       263,
+       672.5
+      ]
+     },
+     "bld_units_13": {
+      "page": 0,
+      "rect": [
+       265,
+       659.15,
+       371.8,
+       672.5
+      ]
+     },
+     "bld_floors_13": {
+      "page": 0,
+      "rect": [
+       373.8,
+       659.15,
+       429.9,
+       672.5
+      ]
+     },
+     "bld_usage_13": {
       "page": 0,
       "rect": [
        431.9,
-       644.19,
+       659.15,
        502.9,
-       657.55
+       672.5
       ]
      },
      "bld_no_13": {
@@ -30534,24 +32242,6 @@
        659.15,
        565.3,
        672.5
-      ]
-     },
-     "bld_use_13": {
-      "page": 0,
-      "rect": [
-       431.9,
-       659.15,
-       502.9,
-       672.5
-      ]
-     },
-     "arch_description": {
-      "page": 0,
-      "rect": [
-       16,
-       713,
-       566,
-       856
       ]
      }
     },

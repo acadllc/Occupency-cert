@@ -2,7 +2,15 @@
 
 export type Dir = 'rtl' | 'ltr';
 
-export type FieldType = 'text' | 'textarea' | 'date' | 'select' | 'multiselect' | 'yesno' | 'photos';
+export type FieldType = 'text' | 'textarea' | 'date' | 'select' | 'multiselect' | 'yesno' | 'photos' | 'table';
+
+/** A column of a table field (e.g. the buildings table of Taqneen Form 13). */
+export interface TableColumn {
+  key: string;
+  en: string;
+  ar: string;
+  dir?: Dir;
+}
 
 export interface FieldOption {
   value: string;
@@ -29,6 +37,8 @@ export interface FieldDef {
   maxItems?: number;
   /** suggested captions for photo details */
   detailOptions?: string[];
+  /** table fields: the columns (rows are limited by maxItems) */
+  columns?: TableColumn[];
   placeholder?: string;
   help?: string;
   pair?: string;
@@ -80,7 +90,10 @@ export interface PhotoEntry {
   notes_ar?: string;
 }
 
-export type FieldValue = string | string[] | PhotoEntry[] | null | undefined;
+/** One row of a table field: column key → cell text. */
+export type TableRow = Record<string, string>;
+
+export type FieldValue = string | string[] | PhotoEntry[] | TableRow[] | null | undefined;
 export type ProjectFields = Record<string, FieldValue>;
 
 export type FontFamily = 'sans' | 'naskh' | 'kufi' | 'din' | 'carlito' | 'tajawal' | 'amiri';

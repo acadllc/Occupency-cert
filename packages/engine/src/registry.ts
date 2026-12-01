@@ -68,6 +68,11 @@ export function validateFields(registry: FieldRegistry, fields: ProjectFields): 
       if (/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/.test(v)) errors[f.key] = 'Contains invalid control characters.';
     }
     if (f.type === 'photos' && Array.isArray(v) && f.maxItems && v.length > f.maxItems) errors[f.key] = `Maximum ${f.maxItems} photos.`;
+    if (f.type === 'table' && Array.isArray(v)) {
+      if (f.maxItems && v.length > f.maxItems) errors[f.key] = `Maximum ${f.maxItems} rows.`;
+      const cells = (v as unknown[]).flatMap((row) => (row && typeof row === 'object' ? Object.values(row as Record<string, unknown>) : []));
+      if (cells.some((c) => typeof c !== 'string' || c.length > 200 || /[\u0000-\u0008\u000B\u000C\u000E-\u001F]/.test(c))) errors[f.key] = 'Each cell: up to 200 characters, no control characters.';
+    }
   }
   return errors;
 }

@@ -18,6 +18,11 @@ export const sampleProject: ProjectFields = {
   taqneen_buildings: 'VILLA\nSERVICE BLOCK\nMAJLIS\nLABOUR ROOM\nSTORE 01\nWATER TANK\nELEC. ROOM 01\nGUARD ROOM',
   taqneen_architectural_description: 'Ground floor villa with an external majlis, a service block and a labour room built of steel / sandwich panels.',
   construction_period: 'after_2014',
+  taqneen_buildings_table: [
+    { no: '1', usage: 'فيلا', floors: 'أرضي + أول', units: '1', area: '420', roof: 'خرسانة', condition: 'جيدة' },
+    { no: '2', usage: 'ملحق خدمات', floors: 'أرضي', units: '-', area: '85', roof: 'خرسانة', condition: 'جيدة' },
+    { no: '3', usage: 'مجلس', floors: 'أرضي', units: '-', area: '60', roof: 'معدني', condition: 'جيدة' },
+  ],
   owner_phone: '0501234567',
   owner_id_number: '784-1980-1234567-1',
   owner_nationality_ar: 'إماراتي',

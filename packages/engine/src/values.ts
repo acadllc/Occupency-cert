@@ -1,4 +1,4 @@
-import type { CompanyConfig, FieldDef, FieldRegistry, FieldValue, MappingItem, ProjectFields } from './types';
+import type { CompanyConfig, FieldDef, FieldRegistry, FieldValue, MappingItem, ProjectFields, TableRow } from './types';
 
 /**
  * Value expressions used in template mappings:
@@ -12,6 +12,8 @@ import type { CompanyConfig, FieldDef, FieldRegistry, FieldValue, MappingItem, P
  *                            only lines 1-7 (numbers kept, so a second column can start at 8);
  *                            "buildings|number|lines:3-3" the item's number alone (a "No." column);
  *                            "buildings|count" how many items
+ *   "table|col:usage|lines:3-3"  a table field's cell (column "usage", row 3);
+ *                            "table|col:usage|join" the column's filled cells side by side
  */
 export interface ValueContext {
   fields: ProjectFields;
@@ -124,6 +126,7 @@ function atom(expr: string, ctx: ValueContext): string {
   const def = getField(ctx.registry, key);
   if (!def) throw new Error(`Unknown field in mapping: ${key}`);
   const raw = ctx.fields[key];
+  if (def.type === 'table') return tableValue(raw, [mod, ...more].filter(Boolean));
   if (LIST_MODS.test(mod ?? '')) return listValue(asText(raw), [mod, ...more]);
   if (mod === 'day' || mod === 'month' || mod === 'year') {
     // separate day / month / year boxes on printed forms
@@ -156,6 +159,17 @@ function listValue(text: string, mods: string[]): string {
   const range = mods.map((m) => /^lines:(\d+)-(\d*)$/.exec(m)).find(Boolean);
   if (range) items = items.slice(Number(range[1]) - 1, range[2] ? Number(range[2]) : undefined);
   return items.join('\n');
+}
+
+/** A table field's column: one cell per row (row positions kept), or the filled cells joined. */
+function tableValue(raw: FieldValue, mods: string[]): string {
+  const col = mods.map((m) => /^col:([a-z0-9_]+)$/.exec(m)?.[1]).find(Boolean);
+  if (!col || !Array.isArray(raw)) return '';
+  let cells = (raw as TableRow[]).map((row) => (row && typeof row === 'object' ? String(row[col] ?? '').trim() : ''));
+  const range = mods.map((m) => /^lines:(\d+)-(\d*)$/.exec(m)).find(Boolean);
+  if (range) cells = cells.slice(Number(range[1]) - 1, range[2] ? Number(range[2]) : undefined);
+  if (mods.includes('join')) return cells.filter(Boolean).join(' - ');
+  return cells.join('\n').trim();
 }
 
 // "field=value ? exprIfTrue : exprIfFalse"
@@ -218,6 +232,7 @@ export function isChecked(item: { check: { field: string; option?: string; equal
 export function isEmptyValue(v: FieldValue): boolean {
   if (v == null) return true;
   if (typeof v === 'string') return v.trim() === '';
-  if (Array.isArray(v)) return v.length === 0;
+  // a table whose rows are all blank counts as empty
+  if (Array.isArray(v)) return (v as unknown[]).every((x) => x && typeof x === 'object' && Object.values(x).every((c) => typeof c === 'string' && !c.trim()));
   return false;
 }

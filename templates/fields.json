@@ -461,6 +461,59 @@
       ]
     },
     {
+      "key": "taqneen_buildings_table",
+      "label": "Details of the buildings to be legalized (Form 13)",
+      "labelAr": "تفاصيل المباني المراد تقنين وضعها",
+      "type": "table",
+      "group": "taqneen",
+      "scope": "template",
+      "templates": [
+        "tq-form13"
+      ],
+      "maxItems": 13,
+      "optional": true,
+      "columns": [
+        {
+          "key": "no",
+          "en": "Building No.",
+          "ar": "رقم المبنى",
+          "dir": "ltr"
+        },
+        {
+          "key": "usage",
+          "en": "Building usage",
+          "ar": "استخدام المبنى"
+        },
+        {
+          "key": "floors",
+          "en": "Floor No.",
+          "ar": "عدد الطوابق"
+        },
+        {
+          "key": "units",
+          "en": "Apartments No./Offices",
+          "ar": "عدد الشقق / المكاتب"
+        },
+        {
+          "key": "area",
+          "en": "Building area",
+          "ar": "مساحة البناء",
+          "dir": "ltr"
+        },
+        {
+          "key": "roof",
+          "en": "Roof type",
+          "ar": "نوع السقف"
+        },
+        {
+          "key": "condition",
+          "en": "Building condition",
+          "ar": "حالة المبنى"
+        }
+      ],
+      "help": "Up to 13 rows, printed in the table of Form 13. The Building usage column also fills the architectural description of Form 13, side by side."
+    },
+    {
       "key": "taqneen_architectural_description",
       "label": "Architectural description of the buildings to be legalized",
       "labelAr": "الوصف المعماري للمباني المراد تقنين وضعها",
@@ -470,7 +523,6 @@
       "maxLength": 800,
       "optional": true,
       "templates": [
-        "tq-form13",
         "structural-inspection-report"
       ]
     },
