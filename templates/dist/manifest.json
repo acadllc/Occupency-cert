@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-06",
  "templates": [
   {
    "key": "archive-drawings-explanation",
@@ -345,8 +345,8 @@
   },
   {
    "key": "bld-arch-project-description",
-   "version": 5,
-   "baseSha256": "fb547f5bf91c9665c6d12e2c7bbb1031cc7d674d5a0c451a93316b737cb260ad",
+   "version": 6,
+   "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
    "pageCount": 4
   },
   {
@@ -369,8 +369,8 @@
   },
   {
    "key": "bld-archstr-project-description",
-   "version": 5,
-   "baseSha256": "fb547f5bf91c9665c6d12e2c7bbb1031cc7d674d5a0c451a93316b737cb260ad",
+   "version": 6,
+   "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
    "pageCount": 4
   },
   {
@@ -417,8 +417,8 @@
   },
   {
    "key": "bld-mun-project-description",
-   "version": 5,
-   "baseSha256": "fb547f5bf91c9665c6d12e2c7bbb1031cc7d674d5a0c451a93316b737cb260ad",
+   "version": 6,
+   "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
    "pageCount": 4
   },
   {
