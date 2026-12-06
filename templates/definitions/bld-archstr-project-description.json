@@ -1,6 +1,6 @@
 {
   "key": "bld-archstr-project-description",
-  "version": 6,
+  "version": 7,
   "status": "verified",
   "name": "Project Description and Undertakings",
   "nameAr": "نموذج وصف المشروع والتعهدات للقسائم السكنية",
@@ -9,20 +9,8 @@
   "projectType": "building",
   "source": "private/building/تعديل معماري و انشائي/PROJECT DESCRIPTION 16-09-2026.pdf",
   "format": "pdf",
-  "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values). Page 1 is a flattened image: the engineer licence card baked into it is painted out (it is printed from private storage instead). The empty form fields are flattened.",
+  "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values), used as supplied, including the engineer licence card printed on page 1 (the office chose to keep it in the file). The empty form fields are flattened.",
   "sanitize": [
-    {
-      "op": "image_edit",
-      "page": 0,
-      "fill": [
-        [
-          21,
-          121.5,
-          174,
-          199.5
-        ]
-      ]
-    },
     {
       "op": "flatten_form"
     }
@@ -296,16 +284,6 @@
         732.5,
         352.5,
         837.5
-      ]
-    },
-    "engineer_license_card": {
-      "kind": "rect",
-      "page": 0,
-      "rect": [
-        21.5,
-        121.5,
-        174,
-        199.5
       ]
     },
     "designer_engineer": {
@@ -687,13 +665,6 @@
       "stamp": {
         "size": 105,
         "anchor": "center"
-      }
-    },
-    {
-      "slot": "engineer_license_card",
-      "companyImage": {
-        "name": "engineer_license",
-        "padding": 2
       }
     },
     {
