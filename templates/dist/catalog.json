@@ -12534,7 +12534,7 @@
   {
    "definition": {
     "key": "bld-arch-project-description",
-    "version": 6,
+    "version": 7,
     "status": "verified",
     "name": "Project Description and Undertakings",
     "nameAr": "نموذج وصف المشروع والتعهدات للقسائم السكنية",
@@ -12543,7 +12543,7 @@
     "projectType": "building",
     "source": "private/building/تعديل معماري/PROJECT DESCRIPTION 16-09-2026.pdf",
     "format": "pdf",
-    "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values). Page 1 is a flattened image: the engineer licence card baked into it is painted out (it is printed from private storage instead). The empty form fields are flattened.",
+    "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values), used as supplied, including the engineer licence card printed on page 1 (the office chose to keep it in the file). The empty form fields are flattened.",
     "fields": [
      {
       "slot": "date",
@@ -12892,13 +12892,6 @@
       }
      },
      {
-      "slot": "engineer_license_card",
-      "companyImage": {
-       "name": "engineer_license",
-       "padding": 2
-      }
-     },
-     {
       "slot": "designer_engineer",
       "value": "$designer_engineer_name_ar",
       "font": "sans",
@@ -12947,10 +12940,10 @@
    },
    "layout": {
     "key": "bld-arch-project-description",
-    "version": 6,
+    "version": 7,
     "format": "pdf",
     "sourceSha256": "d31eeadeb4ddac93f9737d4f9d43e3ce762a93a9dfe3f38ee17f4608b6024b4e",
-    "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
+    "baseSha256": "3bed73af7c5d99f1665c60117d78a309b9dc9ca3684ca21535b733884641c7a7",
     "pageCount": 4,
     "pages": [
      {
@@ -13214,15 +13207,6 @@
        732.5,
        352.5,
        837.5
-      ]
-     },
-     "engineer_license_card": {
-      "page": 0,
-      "rect": [
-       21.5,
-       121.5,
-       174,
-       199.5
       ]
      },
      "designer_engineer": {
@@ -14492,7 +14476,7 @@
   {
    "definition": {
     "key": "bld-archstr-project-description",
-    "version": 6,
+    "version": 7,
     "status": "verified",
     "name": "Project Description and Undertakings",
     "nameAr": "نموذج وصف المشروع والتعهدات للقسائم السكنية",
@@ -14501,7 +14485,7 @@
     "projectType": "building",
     "source": "private/building/تعديل معماري و انشائي/PROJECT DESCRIPTION 16-09-2026.pdf",
     "format": "pdf",
-    "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values). Page 1 is a flattened image: the engineer licence card baked into it is painted out (it is printed from private storage instead). The empty form fields are flattened.",
+    "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values), used as supplied, including the engineer licence card printed on page 1 (the office chose to keep it in the file). The empty form fields are flattened.",
     "fields": [
      {
       "slot": "date",
@@ -14850,13 +14834,6 @@
       }
      },
      {
-      "slot": "engineer_license_card",
-      "companyImage": {
-       "name": "engineer_license",
-       "padding": 2
-      }
-     },
-     {
       "slot": "designer_engineer",
       "value": "$designer_engineer_name_ar",
       "font": "sans",
@@ -14905,10 +14882,10 @@
    },
    "layout": {
     "key": "bld-archstr-project-description",
-    "version": 6,
+    "version": 7,
     "format": "pdf",
     "sourceSha256": "d31eeadeb4ddac93f9737d4f9d43e3ce762a93a9dfe3f38ee17f4608b6024b4e",
-    "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
+    "baseSha256": "3bed73af7c5d99f1665c60117d78a309b9dc9ca3684ca21535b733884641c7a7",
     "pageCount": 4,
     "pages": [
      {
@@ -15172,15 +15149,6 @@
        732.5,
        352.5,
        837.5
-      ]
-     },
-     "engineer_license_card": {
-      "page": 0,
-      "rect": [
-       21.5,
-       121.5,
-       174,
-       199.5
       ]
      },
      "designer_engineer": {
@@ -16868,7 +16836,7 @@
   {
    "definition": {
     "key": "bld-mun-project-description",
-    "version": 6,
+    "version": 7,
     "status": "verified",
     "name": "Project Description and Undertakings",
     "nameAr": "نموذج وصف المشروع والتعهدات للقسائم السكنية",
@@ -16877,7 +16845,7 @@
     "projectType": "building",
     "source": "private/building/أوراق تقديم البلدية/PROJECT DESCRIPTION 16-09-2026.pdf",
     "format": "pdf",
-    "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values). Page 1 is a flattened image: the engineer licence card baked into it is painted out (it is printed from private storage instead). The empty form fields are flattened.",
+    "reviewNotes": "Blank DMT form (16-09-2026 edition; no historical values), used as supplied, including the engineer licence card printed on page 1 (the office chose to keep it in the file). The empty form fields are flattened.",
     "fields": [
      {
       "slot": "date",
@@ -17226,13 +17194,6 @@
       }
      },
      {
-      "slot": "engineer_license_card",
-      "companyImage": {
-       "name": "engineer_license",
-       "padding": 2
-      }
-     },
-     {
       "slot": "designer_engineer",
       "value": "$designer_engineer_name_ar",
       "font": "sans",
@@ -17281,10 +17242,10 @@
    },
    "layout": {
     "key": "bld-mun-project-description",
-    "version": 6,
+    "version": 7,
     "format": "pdf",
     "sourceSha256": "d31eeadeb4ddac93f9737d4f9d43e3ce762a93a9dfe3f38ee17f4608b6024b4e",
-    "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
+    "baseSha256": "3bed73af7c5d99f1665c60117d78a309b9dc9ca3684ca21535b733884641c7a7",
     "pageCount": 4,
     "pages": [
      {
@@ -17548,15 +17509,6 @@
        732.5,
        352.5,
        837.5
-      ]
-     },
-     "engineer_license_card": {
-      "page": 0,
-      "rect": [
-       21.5,
-       121.5,
-       174,
-       199.5
       ]
      },
      "designer_engineer": {

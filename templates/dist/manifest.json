@@ -345,8 +345,8 @@
   },
   {
    "key": "bld-arch-project-description",
-   "version": 6,
-   "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
+   "version": 7,
+   "baseSha256": "3bed73af7c5d99f1665c60117d78a309b9dc9ca3684ca21535b733884641c7a7",
    "pageCount": 4
   },
   {
@@ -369,8 +369,8 @@
   },
   {
    "key": "bld-archstr-project-description",
-   "version": 6,
-   "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
+   "version": 7,
+   "baseSha256": "3bed73af7c5d99f1665c60117d78a309b9dc9ca3684ca21535b733884641c7a7",
    "pageCount": 4
   },
   {
@@ -417,8 +417,8 @@
   },
   {
    "key": "bld-mun-project-description",
-   "version": 6,
-   "baseSha256": "aa955038f36743d9efa98baf7e94af34cbb2a0a28b39de9a55f9002dd179bde1",
+   "version": 7,
+   "baseSha256": "3bed73af7c5d99f1665c60117d78a309b9dc9ca3684ca21535b733884641c7a7",
    "pageCount": 4
   },
   {
