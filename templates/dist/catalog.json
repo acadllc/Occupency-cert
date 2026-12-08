@@ -22600,6 +22600,600 @@
   },
   {
    "definition": {
+    "key": "owner-undertaking-temporary-occupancy",
+    "version": 1,
+    "status": "verified",
+    "name": "Owner Undertaking for Temporary Occupancy Certificate",
+    "nameAr": "تعهد المالك لطلب اصدار شهادة اشغال مؤقتة",
+    "description": "DMT form: the owner undertakes that only the areas listed in the temporary occupancy request will be occupied until the full occupancy certificate is issued.",
+    "category": "DMT undertakings",
+    "projectType": "occupancy",
+    "source": "private/occupancy/Owner Undertaking for Temporary Occupancy certificate.pdf",
+    "fileName": "Owner Undertaking for Temporary Occupancy certificate",
+    "format": "pdf",
+    "reviewNotes": "Blank DMT form (no historical values). English values are written after the English label and Arabic values before the Arabic label on the same dotted line. Signed by the owner, so no ACAD stamp. «عنوان المشروع» is left blank (project address is no longer used).",
+    "fields": [
+     {
+      "slot": "project_id_en",
+      "value": "project_id",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "left"
+     },
+     {
+      "slot": "project_id_ar",
+      "value": "project_id",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "right"
+     },
+     {
+      "slot": "date_en",
+      "value": "date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "left",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "date_ar",
+      "value": "date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "right",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "description",
+      "en": "project_description_en",
+      "ar": "project_description_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "owner",
+      "en": "owner_name_en",
+      "ar": "owner_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "developer",
+      "en": "developer_name_en",
+      "ar": "developer_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "consultant",
+      "value": "$consultant_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "rtl",
+      "align": "right"
+     },
+     {
+      "slot": "contractor",
+      "en": "contractor_name_en",
+      "ar": "contractor_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "working_area",
+      "value": "temp_occupancy_areas",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "auto",
+      "align": "start"
+     },
+     {
+      "slot": "type_residential_en",
+      "check": {
+       "field": "project_activity_type",
+       "equals": "residential"
+      },
+      "style": "dot",
+      "size": 4
+     },
+     {
+      "slot": "type_residential_ar",
+      "check": {
+       "field": "project_activity_type",
+       "equals": "residential"
+      },
+      "style": "dot",
+      "size": 4
+     },
+     {
+      "slot": "type_commercial_en",
+      "check": {
+       "field": "project_activity_type",
+       "equals": "commercial"
+      },
+      "style": "dot",
+      "size": 4
+     },
+     {
+      "slot": "type_commercial_ar",
+      "check": {
+       "field": "project_activity_type",
+       "equals": "commercial"
+      },
+      "style": "dot",
+      "size": 4
+     },
+     {
+      "slot": "type_industrial_en",
+      "check": {
+       "field": "project_activity_type",
+       "equals": "industrial"
+      },
+      "style": "dot",
+      "size": 4
+     },
+     {
+      "slot": "type_industrial_ar",
+      "check": {
+       "field": "project_activity_type",
+       "equals": "industrial"
+      },
+      "style": "dot",
+      "size": 4
+     },
+     {
+      "slot": "start_en",
+      "value": "project_start_date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "left",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "start_ar",
+      "value": "project_start_date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "right",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "end_en",
+      "value": "project_end_date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "left",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "end_ar",
+      "value": "project_end_date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "right",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "area",
+      "en": "area_en",
+      "ar": "area_ar",
+      "font": "carlito",
+      "size": 9,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 6
+     },
+     {
+      "slot": "sector",
+      "en": "sector_en",
+      "ar": "sector_ar",
+      "font": "carlito",
+      "size": 9,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 6
+     },
+     {
+      "slot": "plot",
+      "value": "plot_number",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "center"
+     }
+    ]
+   },
+   "layout": {
+    "key": "owner-undertaking-temporary-occupancy",
+    "version": 1,
+    "format": "pdf",
+    "sourceSha256": "7c5165941afd2a01b4621a8282440bd4ee0e457009fb4aeaf773b32f3bf46cce",
+    "baseSha256": "8d944da23879c0a737f0cbd6d2e9dc88d2878d7abd99ca2aa829ad3043236024",
+    "pageCount": 1,
+    "pages": [
+     {
+      "width": 595.44,
+      "height": 841.68
+     }
+    ],
+    "slots": {
+     "project_id_en": {
+      "page": 0,
+      "rect": [
+       70,
+       82.5,
+       178,
+       96
+      ],
+      "baseline": 92.5
+     },
+     "project_id_ar": {
+      "page": 0,
+      "rect": [
+       423,
+       82.5,
+       532,
+       96
+      ],
+      "baseline": 92.5
+     },
+     "date_en": {
+      "page": 0,
+      "rect": [
+       97,
+       96.6,
+       227,
+       110.1
+      ],
+      "baseline": 106.6
+     },
+     "date_ar": {
+      "page": 0,
+      "rect": [
+       379,
+       96.6,
+       506,
+       110.1
+      ],
+      "baseline": 106.6
+     },
+     "description": {
+      "page": 0,
+      "rect": [
+       110,
+       116.6,
+       521,
+       130.1
+      ],
+      "baseline": 126.6
+     },
+     "owner": {
+      "page": 0,
+      "rect": [
+       99,
+       166.3,
+       520,
+       179.8
+      ],
+      "baseline": 176.3
+     },
+     "developer": {
+      "page": 0,
+      "rect": [
+       138,
+       188.5,
+       494,
+       202
+      ],
+      "baseline": 198.5
+     },
+     "consultant": {
+      "page": 0,
+      "rect": [
+       102,
+       210.1,
+       518,
+       223.6
+      ],
+      "baseline": 220.1
+     },
+     "contractor": {
+      "page": 0,
+      "rect": [
+       100,
+       232.4,
+       531,
+       245.9
+      ],
+      "baseline": 242.4
+     },
+     "working_area": {
+      "page": 0,
+      "rect": [
+       83,
+       254.7,
+       499,
+       268.2
+      ],
+      "baseline": 264.7
+     },
+     "type_residential_en": {
+      "page": 0,
+      "rect": [
+       19.8,
+       289.6,
+       25.8,
+       295.6
+      ]
+     },
+     "type_residential_ar": {
+      "page": 0,
+      "rect": [
+       565.2,
+       295.6,
+       571.2,
+       301.6
+      ]
+     },
+     "type_commercial_en": {
+      "page": 0,
+      "rect": [
+       19.8,
+       301.7,
+       25.8,
+       307.7
+      ]
+     },
+     "type_commercial_ar": {
+      "page": 0,
+      "rect": [
+       565.2,
+       307.8,
+       571.2,
+       313.8
+      ]
+     },
+     "type_industrial_en": {
+      "page": 0,
+      "rect": [
+       19.8,
+       314,
+       25.8,
+       320
+      ]
+     },
+     "type_industrial_ar": {
+      "page": 0,
+      "rect": [
+       565.2,
+       320.1,
+       571.2,
+       326.1
+      ]
+     },
+     "start_en": {
+      "page": 0,
+      "rect": [
+       67,
+       335.8,
+       228,
+       348
+      ],
+      "baseline": 344.5
+     },
+     "start_ar": {
+      "page": 0,
+      "rect": [
+       354,
+       335.8,
+       535,
+       347.3
+      ],
+      "baseline": 343.8
+     },
+     "end_en": {
+      "page": 0,
+      "rect": [
+       95,
+       352.8,
+       257,
+       366.3
+      ],
+      "baseline": 362.8
+     },
+     "end_ar": {
+      "page": 0,
+      "rect": [
+       348,
+       352,
+       529,
+       365.5
+      ],
+      "baseline": 362
+     },
+     "area": {
+      "page": 0,
+      "rect": [
+       51,
+       379.4,
+       178,
+       392.9
+      ],
+      "baseline": 389.4
+     },
+     "sector": {
+      "page": 0,
+      "rect": [
+       262,
+       379.4,
+       336,
+       392.9
+      ],
+      "baseline": 389.4
+     },
+     "plot": {
+      "page": 0,
+      "rect": [
+       425,
+       379.4,
+       521,
+       392.9
+      ],
+      "baseline": 389.4
+     }
+    },
+    "docx": null,
+    "build": {
+     "engine": "pymupdf 1.28.2"
+    }
+   }
+  },
+  {
+   "definition": {
     "key": "photo-report-mechanical",
     "version": 3,
     "status": "verified",

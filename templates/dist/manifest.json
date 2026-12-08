@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-08",
  "templates": [
   {
    "key": "archive-drawings-explanation",
@@ -515,6 +515,12 @@
    "key": "owner-undertaking-no-sewage-rain-link",
    "version": 2,
    "baseSha256": "76cd32b557033b2df4e833a75fa73be215ef40452d6d8491b261a3c17fda3610",
+   "pageCount": 1
+  },
+  {
+   "key": "owner-undertaking-temporary-occupancy",
+   "version": 1,
+   "baseSha256": "8d944da23879c0a737f0cbd6d2e9dc88d2878d7abd99ca2aa829ad3043236024",
    "pageCount": 1
   },
   {

@@ -669,6 +669,50 @@
       ]
     },
     {
+      "key": "temp_occupancy_areas",
+      "label": "Areas to be occupied (temporary occupancy)",
+      "labelAr": "نطاق مساحة الأشغال",
+      "type": "text",
+      "dir": "rtl",
+      "group": "document",
+      "scope": "template",
+      "templates": [
+        "owner-undertaking-temporary-occupancy"
+      ],
+      "maxLength": 200,
+      "optional": true,
+      "placeholder": "مثال: الدور الأرضي والأول"
+    },
+    {
+      "key": "project_activity_type",
+      "label": "Project type (temporary occupancy)",
+      "labelAr": "طبيعة النشاط",
+      "type": "select",
+      "group": "document",
+      "scope": "template",
+      "templates": [
+        "owner-undertaking-temporary-occupancy"
+      ],
+      "default": "residential",
+      "options": [
+        {
+          "value": "residential",
+          "en": "Residential",
+          "ar": "سكني"
+        },
+        {
+          "value": "commercial",
+          "en": "Commercial",
+          "ar": "تجاري"
+        },
+        {
+          "value": "industrial",
+          "en": "Industrial",
+          "ar": "صناعي"
+        }
+      ]
+    },
+    {
       "key": "building_has_lifts",
       "label": "Does the building have lifts?",
       "labelAr": "هل يحتوي المبنى على مصاعد؟",
