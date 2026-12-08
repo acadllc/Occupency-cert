@@ -65,6 +65,8 @@ export const sampleProject: ProjectFields = {
   needs_backfilling: 'no',
   permit_before_backfilling: 'yes',
   number_of_users_ar: 'أسرة واحدة فقط',
+  temp_occupancy_areas: 'الدور الأرضي والدور الأول',
+  project_activity_type: 'commercial',
   building_has_lifts: 'no',
   structural_members: ['foundations', 'ground_beams', 'columns', 'concrete_slabs'],
   structural_members_adequate: 'yes',
