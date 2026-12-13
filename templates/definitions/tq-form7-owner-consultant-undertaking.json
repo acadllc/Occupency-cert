@@ -1,0 +1,340 @@
+{
+  "key": "tq-form7-owner-consultant-undertaking",
+  "version": 1,
+  "status": "verified",
+  "name": "Owner's & Consultant Undertaking for Fixation of Existing Buildings (Form 7)",
+  "nameAr": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+  "description": "DMT Form 07: joint owner and consultant undertaking that the existing buildings are structurally sound and the submitted drawings match what is built.",
+  "projectType": "taqneen",
+  "source": "private/taqneen/06 form7-owner-consultant-undertaking.pdf",
+  "fileName": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+  "format": "pdf",
+  "reviewNotes": "Filled DMT form from another consultant. Sanitize removes all project data (project ID, date, description, owner, plot, land usage) and the other consultant stamp/signature. ACAD stamp goes in the consultant section.",
+  "sanitize": [
+    {"op": "redact_spans", "page": 0, "font": "TimesNewRoman"},
+    {"op": "redact_spans", "page": 0, "font": "Times-Roman", "region": [0, 70, 600, 240]},
+    {"op": "remove_image", "page": 0, "bbox": [294.6, 472.1, 505.3, 614.5], "label": "other consultant stamp"},
+    {"op": "remove_image", "page": 0, "bbox": [371.7, 723.0, 468.2, 802.2], "label": "owner signature"}
+  ],
+  "slots": {
+    "project_id_en": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        27,
+        76.0,
+        414,
+        89.5
+      ],
+      "baseline": 86
+    },
+    "project_id_ar": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        414,
+        76.0,
+        526,
+        89.5
+      ],
+      "baseline": 86
+    },
+    "date_en": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        27,
+        90.0,
+        414,
+        103.5
+      ],
+      "baseline": 100
+    },
+    "date_ar": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        415,
+        90.0,
+        544,
+        103.5
+      ],
+      "baseline": 100
+    },
+    "description": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        22,
+        113.0,
+        514,
+        126.5
+      ],
+      "baseline": 123
+    },
+    "owner": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        26,
+        145.0,
+        530,
+        158.5
+      ],
+      "baseline": 155
+    },
+    "developer": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        28,
+        173.0,
+        495,
+        186.5
+      ],
+      "baseline": 183
+    },
+    "plot": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        387,
+        197.0,
+        525,
+        210.5
+      ],
+      "baseline": 207
+    },
+    "sector": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        145,
+        197.0,
+        300,
+        210.5
+      ],
+      "baseline": 207
+    },
+    "area": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        27,
+        197.0,
+        145,
+        210.5
+      ],
+      "baseline": 207
+    },
+    "land_usage": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        26,
+        219.0,
+        515,
+        232.5
+      ],
+      "baseline": 229
+    },
+    "stamp": {
+      "kind": "rect",
+      "page": 0,
+      "rect": [
+        400,
+        470,
+        575,
+        620
+      ]
+    }
+  },
+  "fields": [
+    {
+      "slot": "project_id_en",
+      "value": "project_id",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "dir": "ltr",
+      "align": "left"
+    },
+    {
+      "slot": "project_id_ar",
+      "value": "project_id",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "dir": "ltr",
+      "align": "right"
+    },
+    {
+      "slot": "date_en",
+      "value": "date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "dir": "ltr",
+      "align": "left",
+      "knockoutSlot": true
+    },
+    {
+      "slot": "date_ar",
+      "value": "date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "dir": "ltr",
+      "align": "right",
+      "knockoutSlot": true
+    },
+    {
+      "slot": "description",
+      "en": "project_description_en",
+      "ar": "project_description_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "gap": 14
+    },
+    {
+      "slot": "owner",
+      "en": "owner_name_en",
+      "ar": "owner_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "gap": 14
+    },
+    {
+      "slot": "developer",
+      "en": "developer_name_en",
+      "ar": "developer_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "gap": 14
+    },
+    {
+      "slot": "plot",
+      "value": "plot_number",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "dir": "ltr",
+      "align": "center"
+    },
+    {
+      "slot": "sector",
+      "en": "sector_en",
+      "ar": "sector_ar",
+      "font": "carlito",
+      "size": 9,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "gap": 6
+    },
+    {
+      "slot": "area",
+      "en": "area_en",
+      "ar": "area_ar",
+      "font": "carlito",
+      "size": 9,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "gap": 6
+    },
+    {
+      "slot": "land_usage",
+      "value": "tq_land_usage",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+        1.5,
+        0,
+        1.5,
+        0
+      ],
+      "dir": "auto",
+      "align": "start"
+    },
+    {
+      "slot": "stamp",
+      "stamp": {
+        "size": 120,
+        "anchor": "bottom-right",
+        "page": 0
+      }
+    }
+  ]
+}

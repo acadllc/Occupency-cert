@@ -15,6 +15,7 @@ export const sampleProject: ProjectFields = {
   floors_count: 'أرضي + أول',
   buildings_to_certify_count: '2',
   determination_usage_ar: 'المزرعة',
+  tq_land_usage: 'مباني سكنية – عقار سكني',
   building_ratio: '35 %',
   taqneen_buildings: 'VILLA\nSERVICE BLOCK\nMAJLIS\nLABOUR ROOM\nSTORE 01\nWATER TANK\nELEC. ROOM 01\nGUARD ROOM',
   taqneen_architectural_description: 'Ground floor villa with an external majlis, a service block and a labour room built of steel / sandwich panels.',

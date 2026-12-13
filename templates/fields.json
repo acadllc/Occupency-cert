@@ -458,6 +458,21 @@
       "scope": "template"
     },
     {
+      "key": "tq_land_usage",
+      "label": "Land usage (Taqneen – Form 7)",
+      "labelAr": "استخدام الأرض",
+      "type": "text",
+      "dir": "rtl",
+      "group": "document",
+      "scope": "template",
+      "templates": [
+        "tq-form7-owner-consultant-undertaking"
+      ],
+      "maxLength": 200,
+      "optional": true,
+      "placeholder": "مثال: مباني تجارية – عقار تجاري / تجارية"
+    },
+    {
       "key": "taqneen_buildings",
       "label": "Project components – existing buildings (one per line)",
       "labelAr": "مكونات المشروع – المباني القائمة (مبنى في كل سطر)",

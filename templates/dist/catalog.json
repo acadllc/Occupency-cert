@@ -33809,6 +33809,348 @@
   },
   {
    "definition": {
+    "key": "tq-form7-owner-consultant-undertaking",
+    "version": 1,
+    "status": "verified",
+    "name": "Owner's & Consultant Undertaking for Fixation of Existing Buildings (Form 7)",
+    "nameAr": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+    "description": "DMT Form 07: joint owner and consultant undertaking that the existing buildings are structurally sound and the submitted drawings match what is built.",
+    "projectType": "taqneen",
+    "source": "private/taqneen/06 form7-owner-consultant-undertaking.pdf",
+    "fileName": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+    "format": "pdf",
+    "reviewNotes": "Filled DMT form from another consultant. Sanitize removes all project data (project ID, date, description, owner, plot, land usage) and the other consultant stamp/signature. ACAD stamp goes in the consultant section.",
+    "fields": [
+     {
+      "slot": "project_id_en",
+      "value": "project_id",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "left"
+     },
+     {
+      "slot": "project_id_ar",
+      "value": "project_id",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "right"
+     },
+     {
+      "slot": "date_en",
+      "value": "date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "left",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "date_ar",
+      "value": "date",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "right",
+      "knockoutSlot": true
+     },
+     {
+      "slot": "description",
+      "en": "project_description_en",
+      "ar": "project_description_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "owner",
+      "en": "owner_name_en",
+      "ar": "owner_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "developer",
+      "en": "developer_name_en",
+      "ar": "developer_name_ar",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 14
+     },
+     {
+      "slot": "plot",
+      "value": "plot_number",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "ltr",
+      "align": "center"
+     },
+     {
+      "slot": "sector",
+      "en": "sector_en",
+      "ar": "sector_ar",
+      "font": "carlito",
+      "size": 9,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 6
+     },
+     {
+      "slot": "area",
+      "en": "area_en",
+      "ar": "area_ar",
+      "font": "carlito",
+      "size": 9,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "gap": 6
+     },
+     {
+      "slot": "land_usage",
+      "value": "tq_land_usage",
+      "font": "carlito",
+      "size": 10,
+      "minSize": 5.5,
+      "knockout": true,
+      "padding": [
+       1.5,
+       0,
+       1.5,
+       0
+      ],
+      "dir": "auto",
+      "align": "start"
+     },
+     {
+      "slot": "stamp",
+      "stamp": {
+       "size": 120,
+       "anchor": "bottom-right",
+       "page": 0
+      }
+     }
+    ]
+   },
+   "layout": {
+    "key": "tq-form7-owner-consultant-undertaking",
+    "version": 1,
+    "format": "pdf",
+    "sourceSha256": "dd31cea56f5b978cf99d9d3da9708afff9de42c6fe85389432cd9b36a318b7da",
+    "baseSha256": "b8244a6b32933972a0dd84eefee5651d0ce88242a4b2688de1649672c8308289",
+    "pageCount": 1,
+    "pages": [
+     {
+      "width": 595.32,
+      "height": 841.92
+     }
+    ],
+    "slots": {
+     "project_id_en": {
+      "page": 0,
+      "rect": [
+       27,
+       76,
+       414,
+       89.5
+      ],
+      "baseline": 86
+     },
+     "project_id_ar": {
+      "page": 0,
+      "rect": [
+       414,
+       76,
+       526,
+       89.5
+      ],
+      "baseline": 86
+     },
+     "date_en": {
+      "page": 0,
+      "rect": [
+       27,
+       90,
+       414,
+       103.5
+      ],
+      "baseline": 100
+     },
+     "date_ar": {
+      "page": 0,
+      "rect": [
+       415,
+       90,
+       544,
+       103.5
+      ],
+      "baseline": 100
+     },
+     "description": {
+      "page": 0,
+      "rect": [
+       22,
+       113,
+       514,
+       126.5
+      ],
+      "baseline": 123
+     },
+     "owner": {
+      "page": 0,
+      "rect": [
+       26,
+       145,
+       530,
+       158.5
+      ],
+      "baseline": 155
+     },
+     "developer": {
+      "page": 0,
+      "rect": [
+       28,
+       173,
+       495,
+       186.5
+      ],
+      "baseline": 183
+     },
+     "plot": {
+      "page": 0,
+      "rect": [
+       387,
+       197,
+       525,
+       210.5
+      ],
+      "baseline": 207
+     },
+     "sector": {
+      "page": 0,
+      "rect": [
+       145,
+       197,
+       300,
+       210.5
+      ],
+      "baseline": 207
+     },
+     "area": {
+      "page": 0,
+      "rect": [
+       27,
+       197,
+       145,
+       210.5
+      ],
+      "baseline": 207
+     },
+     "land_usage": {
+      "page": 0,
+      "rect": [
+       26,
+       219,
+       515,
+       232.5
+      ],
+      "baseline": 229
+     },
+     "stamp": {
+      "page": 0,
+      "rect": [
+       400,
+       470,
+       575,
+       620
+      ]
+     }
+    },
+    "docx": null,
+    "build": {
+     "engine": "pymupdf 1.28.2"
+    }
+   }
+  },
+  {
+   "definition": {
     "key": "tq-inspection-request",
     "version": 1,
     "status": "verified",
