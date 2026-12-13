@@ -33809,6 +33809,41 @@
   },
   {
    "definition": {
+    "key": "tq-form7-owner-consultant-undertaking",
+    "version": 1,
+    "status": "verified",
+    "name": "Owner's & Consultant Undertaking for Fixation of Existing Buildings (Form 7)",
+    "nameAr": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+    "description": "DMT Form 07: joint owner and consultant undertaking that the existing buildings are structurally sound and the submitted drawings match what is built.",
+    "projectType": "taqneen",
+    "source": "private/taqneen/06 form7-owner-consultant-undertaking.pdf",
+    "fileName": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+    "format": "pdf",
+    "reviewNotes": "Filled DMT form from another consultant. Sanitize removes all project data and the other consultant stamp/signature. No fields: downloads as a blank form.",
+    "fields": []
+   },
+   "layout": {
+    "key": "tq-form7-owner-consultant-undertaking",
+    "version": 1,
+    "format": "pdf",
+    "sourceSha256": "dd31cea56f5b978cf99d9d3da9708afff9de42c6fe85389432cd9b36a318b7da",
+    "baseSha256": "b8244a6b32933972a0dd84eefee5651d0ce88242a4b2688de1649672c8308289",
+    "pageCount": 1,
+    "pages": [
+     {
+      "width": 595.32,
+      "height": 841.92
+     }
+    ],
+    "slots": {},
+    "docx": null,
+    "build": {
+     "engine": "pymupdf 1.28.2"
+    }
+   }
+  },
+  {
+   "definition": {
     "key": "tq-inspection-request",
     "version": 1,
     "status": "verified",
