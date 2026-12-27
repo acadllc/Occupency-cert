@@ -1,0 +1,19 @@
+{
+ "key": "tq-form7-owner-consultant-undertaking",
+ "version": 1,
+ "format": "pdf",
+ "sourceSha256": "dd31cea56f5b978cf99d9d3da9708afff9de42c6fe85389432cd9b36a318b7da",
+ "baseSha256": "b8244a6b32933972a0dd84eefee5651d0ce88242a4b2688de1649672c8308289",
+ "pageCount": 1,
+ "pages": [
+  {
+   "width": 595.32,
+   "height": 841.92
+  }
+ ],
+ "slots": {},
+ "docx": null,
+ "build": {
+  "engine": "pymupdf 1.28.2"
+ }
+}

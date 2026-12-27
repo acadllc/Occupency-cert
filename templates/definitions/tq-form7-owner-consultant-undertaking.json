@@ -1,0 +1,21 @@
+{
+  "key": "tq-form7-owner-consultant-undertaking",
+  "version": 1,
+  "status": "verified",
+  "name": "Owner's & Consultant Undertaking for Fixation of Existing Buildings (Form 7)",
+  "nameAr": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+  "description": "DMT Form 07: joint owner and consultant undertaking that the existing buildings are structurally sound and the submitted drawings match what is built.",
+  "projectType": "taqneen",
+  "source": "private/taqneen/06 form7-owner-consultant-undertaking.pdf",
+  "fileName": "تعهد المالك والاستشاري بحالة تقنين وضع مباني قائمة",
+  "format": "pdf",
+  "reviewNotes": "Filled DMT form from another consultant. Sanitize removes all project data and the other consultant stamp/signature. No fields: downloads as a blank form.",
+  "sanitize": [
+    {"op": "redact_spans", "page": 0, "font": "TimesNewRoman"},
+    {"op": "redact_spans", "page": 0, "font": "Times-Roman", "region": [0, 70, 600, 240]},
+    {"op": "remove_image", "page": 0, "bbox": [294.6, 472.1, 505.3, 614.5], "label": "other consultant stamp"},
+    {"op": "remove_image", "page": 0, "bbox": [371.7, 723.0, 468.2, 802.2], "label": "owner signature"}
+  ],
+  "slots": {},
+  "fields": []
+}
